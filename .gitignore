@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.pyc
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Environment and editor
+.env
+.vscode/
+
+# OS
+Thumbs.db
+.DS_Store
+
+# Survey microdata: download from the original source (see data/README.md)
+data/raw/GamingStudy_data.csv
+data/processed/young_workers_clean.csv
